@@ -1,4 +1,4 @@
-package com.example.init;
+package com.github.ginafro1.videoutility.init;
 
 import org.spongepowered.asm.lib.tree.ClassNode;
 import org.spongepowered.asm.mixin.extensibility.IMixinConfigPlugin;
